@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 48" role="img" aria-labelledby="title">
+    <title id="title">CR7 - Colin Rolance D</title>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            #initials { fill: #f5f6ff; }
+            #accent { fill: #92aaff; }
+        }
+    </style>
+    <g transform="translate(4 0) skewX(-7)">
+        <path id="initials" fill="#101422" fill-rule="evenodd" d="
+            M40 0H23C9 0 0 9 0 23V25C0 39 9 48 23 48H33L40 37H24C17 37 12 33 12 25V23C12 16 17 11 24 11H33Z
+            M43 48V0H65C76 0 83 6.4 83 16.5C83 23.7 79 29 72.5 31.5L84 48H70L60 33H55V48Z
+            M55 11V22.5H64C68.5 22.5 71 20.5 71 16.7S68.5 11 64 11Z"/>
+        <path id="accent" fill="#3456eb" d="M19 15H28L36 24L28 33H19L27 24Z M82 0H124V10L101 48H87L109.5 11H89Z"/>
+    </g>
+</svg>

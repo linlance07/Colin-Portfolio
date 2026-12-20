@@ -46,9 +46,8 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="container header-inner">
-            <a class="brand" href="#home" aria-label="Colin Rolance D, home">
-                <svg class="icon" aria-hidden="true"><use href="#code"/></svg>
-                Colin<span>.</span>
+            <a class="brand" href="#home" aria-label="CR7, Colin Rolance D, home">
+                <img src="img/cr7.svg" width="96" height="36" alt="CR7">
             </a>
             <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Toggle navigation" hidden>
                 <span></span><span></span>
@@ -79,7 +78,7 @@
                     <p class="greeting">Hello, I&rsquo;m</p>
                     <h1 id="name">Colin Rolance D<span>.</span></h1>
                     <p class="role">Software Development Engineer <span>at <a href="#experience"><img src="img/phonepe.png" alt="" width="26" height="26">PhonePe</a></span></p>
-                    <p class="bio">I build backend systems and AI tools for developers. I led the creation of <strong>Wingman</strong>, an AI agent that tests Android and iOS apps.</p>
+                    <p class="bio">Backend engineer specializing in distributed systems and applied AI. I&rsquo;m most proud of building <strong>Wingman</strong>, an AI agent that automates Android and iOS app testing&mdash;scaling to ~400 daily active users and boosting automation velocity 20x.</p>
                     <div class="hero-actions">
                         <a class="button primary" href="#projects">
                             View projects <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
@@ -159,18 +158,18 @@
                     </div>
                     <div class="job-description">
                         <h3>Software Development Engineer</h3>
-                        <p>I led PhonePe&rsquo;s first major AI initiative: <strong>Wingman</strong>, a tool that tests Android and iOS apps. About 400 developers and QA engineers use it daily. I ran workshops to help teams automate tests earlier in development.</p>
+                        <p>I led one of PhonePe&rsquo;s first major AI initiatives: <strong>Wingman</strong>, a tool that tests Android and iOS apps. I ran workshops across the company to help teams automate tests earlier in development. About 400 developers and QA engineers use Wingman daily.</p>
                         <ul>
-                            <li>Teams went from automating one test a week to four a day, a <strong>20&times; speedup</strong> with about <strong>95% accuracy</strong>.</li>
-                            <li>I built a response cache that cut LLM token usage and API costs by <strong>~70%</strong>.</li>
-                            <li>My backend services handle <strong>100K+ requests a day</strong>. I built event pipelines and Grafana alerts and took on-call shifts to maintain <strong>99.9% uptime</strong>.</li>
+                            <li>With Wingman, teams went from <strong>1 to 20 automated tests per week</strong> at about <strong>95% accuracy</strong>.</li>
+                            <li>I built Java microservices with Dropwizard that handle <strong>100K+ requests a day</strong>. I set up event ingestion pipelines and Grafana alerts and handled on-call incidents to maintain <strong>99.9% uptime</strong>.</li>
+                            <li>I designed an LLM response cache that cut token usage and API costs by <strong>~70%</strong>.</li>
                         </ul>
                         <details>
                             <summary>Architecture, tooling &amp; hiring <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
                             <p><strong>Agent framework.</strong> I wrote the high- and low-level designs and led a three-month expansion from a cloud service built on the OpenAI SDK to a local CLI using the GitHub Copilot SDK, custom agents, skills and hooks.</p>
                             <p><strong>Mobile testing.</strong> I built Model Context Protocol (MCP) servers that give agents live test data and access to Appium to run tests on Android and iOS.</p>
-                            <p><strong>Slack bot.</strong> I connected Slack commands to APIs so hundreds of engineers could update Jira and prepare test data without switching to a console.</p>
-                            <p><strong>Hiring.</strong> I represented PhonePe at campus hiring events, wrote algorithm problems for online assessments and conducted 20+ technical interviews.</p>
+                            <p><strong>Slack bot.</strong> I built a secure, event-driven bot that turns Slack commands into API calls. About 200 engineers use it daily to update Jira and set up test data.</p>
+                            <p><strong>Hiring.</strong> I conducted 20+ technical interviews and wrote algorithm problems for PhonePe&rsquo;s online campus hiring assessments.</p>
                         </details>
                     </div>
                 </article>
@@ -181,7 +180,12 @@
                     </div>
                     <div class="job-description">
                         <h3>Software Development Engineer Intern</h3>
-                        <p>I built Java and Dropwizard APIs to create, read, update and delete test cases, along with wrapper APIs to lock and unlock devices.</p>
+                        <p>My six-month internship led to a full-time engineering role at PhonePe.</p>
+                        <ul>
+                            <li>I built CRUD APIs in Java and Dropwizard for the test case and device management services.</li>
+                            <li>I maintained both services, fixed bugs and handled production incidents on call.</li>
+                            <li>I built the HR department&rsquo;s first AI tool to summarize 360&deg; feedback across PhonePe.</li>
+                        </ul>
                     </div>
                 </article>
             </div>
@@ -233,7 +237,7 @@
                 <div>
                     <h3><svg class="icon" aria-hidden="true"><use href="#server"/></svg>Backend &amp; distributed systems</h3>
                     <ul class="tags">
-                        <li>Dropwizard</li><li>Flask</li><li>FastAPI</li><li>REST APIs</li><li>Kafka</li><li>Redis</li><li>System design</li><li>Microservices</li>
+                        <li>Dropwizard</li><li>Flask</li><li>REST APIs</li><li>Kafka</li><li>Redis</li><li>FastAPI</li><li>Microservices</li>
                     </ul>
                 </div>
                 <div>

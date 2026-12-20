@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-    <rect width="32" height="32" rx="8" fill="#3456eb"/>
-    <path d="m10 11-5 5 5 5m12-10 5 5-5 5M18 7l-4 18" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/>
+    <title>CR7</title>
+    <rect width="32" height="32" rx="7" fill="#3456eb"/>
+    <path transform="translate(1.5 0) skewX(-7)" fill="#fff" fill-rule="evenodd" d="
+        M10.5 8H8C4 8 2 11 2 16S4 24 8 24H9L10.5 20.5H8.5Q5.5 20.5 5.5 16T8.5 11.5H9Z
+        M11.75 24V8H16C19.5 8 21 10 21 13.5Q21 17 18.5 18.2L21 24H17.5L15 18.5V24Z
+        M15 11.25V15.5H16.25Q18 15.5 18 13.3T16.25 11.25Z
+        M21 8H30V11L25 24H22L26.5 11.5H22.5Z"/>
 </svg>

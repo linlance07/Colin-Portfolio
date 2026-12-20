@@ -14,6 +14,7 @@ Open [localhost:8000](http://127.0.0.1:8000/). The site uses relative asset path
 
 - Edit [index.html](./index.html) for content, links and search metadata. Replace the [downloadable resume](./Colin-Rolance-D-Resume.pdf) when those details change.
 - Colors and layout are in [style.css](./css/style.css). [main.js](./js/main.js) handles navigation, theme preference and the visitor count. The page remains readable without JavaScript.
+- The [CR7 logo](./img/cr7.svg) adapts to the page theme. The [browser icon](./img/mark.svg) uses simpler lettering for small sizes.
 - Images and illustrations are in [img](./img/). DM Sans is served locally under the [SIL Open Font License](./css/OFL.txt).
 
 ## Visitor count
