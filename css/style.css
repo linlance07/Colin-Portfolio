@@ -490,8 +490,8 @@ details[open] .icon { transform: rotate(45deg); }
 .rankings .icon:last-child { margin-left: auto; }
 .education { display: flex; align-items: center; gap: 22px; }
 .education p { margin-top: 6px; }
-.degree { flex-shrink: 0; margin-left: auto; text-align: right; }
-.degree strong { display: block; font-size: 1.0625rem; }
+.degree { display: grid; flex-shrink: 0; margin-left: auto; text-align: right; }
+.degree strong { font-size: 1.0625rem; }
 
 /* Contact */
 footer { background: #111626; color: #c2c9dc; }
@@ -613,7 +613,7 @@ footer a:hover { color: #9cb2ff; }
     .rankings { margin-top: 24px; }
     .rankings a { padding: 14px 18px; font-size: .875rem; gap: 16px; }
     .education { align-items: flex-start; flex-direction: column; gap: 15px; }
-    .degree { margin-left: 0; display: flex; align-items: center; gap: 14px; font-size: .9375rem; }
+    .degree { margin-left: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; font-size: .9375rem; }
     .degree strong { font-size: inherit; }
     .contact { align-items: flex-start; flex-direction: column; }
     .contact-links { display: flex; flex-wrap: wrap; gap: 14px 24px; font-size: .9375rem; }
